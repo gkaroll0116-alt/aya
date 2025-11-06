@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>AYA — Mochilas Artesanales</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AYA: mochilas artesanales colombianas, hechas a mano con materiales tradicionales y diseño contemporáneo.">
+  <style>
+    :root{
+      --bg:#f7f0e7; --ink:#2c2c2c; --muted:#6b6b6b; --brand:#0f6b5d; --accent:#b08968;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--ink); background:var(--bg); line-height:1.55}
+    header{position:sticky; top:0; background:#fff8; backdrop-filter:saturate(120%) blur(10px); border-bottom:1px solid #eadfd4; z-index:5}
+    .wrap{max-width:1120px; margin:auto; padding:0 20px}
+    nav{display:flex; align-items:center; justify-content:space-between; padding:12px 0}
+    nav a{color:var(--ink); text-decoration:none; padding:8px 10px; font-weight:600}
+    .hero{position:relative; display:grid; grid-template-columns:1.1fr 1fr; gap:28px; padding:56px 0 32px}
+    .hero::before{content:""; position:absolute; inset:0; background:url('assets/hero.jpg') center/cover no-repeat; filter:contrast(1.05) saturate(1.02); opacity:.25}
+    .hero>div{position:relative}
+    .hero-img{aspect-ratio:16/11; background:url('assets/hero.jpg') center/cover no-repeat; border-radius:14px; box-shadow:0 10px 30px #00000020}
+    .hero h1{font-size:clamp(28px,5vw,44px); margin:0 0 10px}
+    .kicker{color:var(--brand); text-transform:uppercase; letter-spacing:.07em; font-weight:800; font-size:.9rem}
+    .cta{display:flex; gap:12px; margin-top:16px; flex-wrap:wrap}
+    .btn{padding:11px 16px; border-radius:12px; border:1px solid var(--brand); color:#fff; background:var(--brand); cursor:pointer; text-decoration:none}
+    .btn.outline{background:transparent; color:var(--brand)}
+    section{padding:64px 0; border-top:1px solid #eadfd4}
+    h2{font-size:clamp(22px,3.6vw,30px); margin:0 0 12px}
+    .grid{display:grid; gap:20px}
+    .cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+    .card{background:#fff; border:1px solid #eadfd4; border-radius:14px; padding:16px; box-shadow:0 6px 20px #00000010}
+    .img{aspect-ratio:1/1; background:#ddd; border-radius:12px; overflow:hidden}
+    .img>img{width:100%; height:100%; object-fit:cover; display:block}
+    .muted{color:var(--muted)}
+    .pill{display:inline-block; padding:4px 10px; border-radius:999px; background:#e8f1ef; color:var(--brand); font-weight:700; font-size:.85rem}
+    footer{padding:40px 0; color:#555; text-align:center}
+    .process{display:grid; grid-template-columns:1fr 1fr; gap:22px}
+    .process .photo{border-radius:14px; overflow:hidden; box-shadow:0 8px 24px #00000018}
+    @media (max-width:920px){ .hero{grid-template-columns:1fr} .process{grid-template-columns:1fr} }
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <div style="display:flex;align-items:center;gap:10px">
+        <img src="assets/logo_cover.jpg" alt="AYA logo" style="width:34px;height:34px;border-radius:50%;object-fit:cover;border:1px solid #eadfd4;">
+        <div><strong>AYA</strong> · Mochilas artesanales</div>
+      </div>
+      <div>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#materiales">Materiales</a>
+        <a href="#coleccion">Colección</a>
+        <a href="#contacto">WhatsApp</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="hero">
+    <div class="hero-img"></div>
+    <div>
+      <div class="kicker">Hecho a mano en Colombia</div>
+      <h1>Mochilas con historia, diseño y raíces</h1>
+      <p>Desde febrero de 2024, en AYA trabajamos junto a artesanas y artesanos para crear piezas únicas, justas y duraderas. Cada mochila cuenta un origen, una técnica y unas manos que la hacen irrepetible. Síguenos en Instagram: <strong>@aya_artesanias</strong>.</p>
+      <div class="cta">
+        <a class="btn" href="#coleccion">Ver colección</a>
+        <a class="btn outline" href="https://instagram.com/aya_artesanias" target="_blank" rel="noopener">Instagram</a>
+        <a class="btn" href="https://wa.me/57321200200" target="_blank" rel="noopener">WhatsApp: +57 321200200</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="nosotros">
+    <h2>Quiénes somos</h2>
+    <p>AYA es una marca colombiana de mochilas artesanales fundada en febrero de 2024. Trabajamos junto a artesanas y artesanos que tejen historia, identidad y diseño en cada pieza. Creemos en la moda lenta, el pago justo y la trazabilidad: cada mochila cuenta un origen, una técnica y unas manos que la hacen única.</p>
+    <div class="process">
+      <div class="photo"><img src="assets/process.jpg" alt="Proceso de tejido artesanal"></div>
+      <div class="card">
+        <div class="pill">Misión</div>
+        <p>Crear mochilas y accesorios artesanales con calidad superior, honrando técnicas locales y generando ingresos justos para nuestras y nuestros artesanos, ofreciendo piezas duraderas y versátiles.</p>
+        <div class="pill" style="margin-top:12px">Visión</div>
+        <p>Ser referente de artesanía contemporánea en Latinoamérica: sostenible, transparente y cercana, ampliando nuestra red de talleres y comunidades aliadas sin perder el toque humano.</p>
+        <div class="pill" style="margin-top:12px">Valores</div>
+        <p>Comercio justo · Transparencia · Preservación de técnicas · Producción responsable · Diseño duradero.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="materiales">
+    <h2>Materiales y acabados</h2>
+    <div class="grid cols-3">
+      <div class="card">
+        <div class="img"><img src="assets/product_1.jpg" alt="Bolso tejido algodón"></div>
+        <h3>Algodón</h3>
+        <p class="muted">El más común: local/tradicional y procesado comercial.</p>
+      </div>
+      <div class="card">
+        <div class="img"><img src="assets/hero.jpg" alt="Mochilas en acrílico"></div>
+        <h3>Acrílico / estambre</h3>
+        <p class="muted">Resistente, disponible y de colores vivos; alta rotación.</p>
+      </div>
+      <div class="card">
+        <div class="img"><img src="assets/product_2.jpg" alt="Fibras vegetales"></div>
+        <h3>Fibras vegetales</h3>
+        <p class="muted">Fique, palmas, cabuya para piezas de corte tradicional.</p>
+      </div>
+    </div>
+    <p class="muted">También usamos lana en algunas piezas y hilos especiales (metalizados/seda en detalles) para ediciones limitadas. No son la fibra base de la mochila típica.</p>
+  </section>
+
+  <section id="coleccion">
+    <h2>Colección</h2>
+    <div class="grid cols-3">
+      <div class="card">
+        <div class="img"><img src="assets/product_1.jpg" alt="Mochila tradicional"></div>
+        <h3>Mochila Tradicional</h3>
+        <p>Tejido clásico, fibras naturales. Tamaños P/M/G.</p>
+      </div>
+      <div class="card">
+        <div class="img"><img src="assets/product_3.jpg" alt="Mochila contemporánea"></div>
+        <h3>Mochila Contemporánea</h3>
+        <p>Color block y mixes algodón-acrílico para uso diario.</p>
+      </div>
+      <div class="card">
+        <div class="img"><img src="assets/product_4.jpg" alt="Edición especial"></div>
+        <h3>Edición Especial</h3>
+        <p>Detalles con hilos especiales y acabados premium.</p>
+      </div>
+      <div class="card">
+        <div class="img"><img src="assets/product_5.jpg" alt="Mochila con flecos playa"></div>
+        <h3>Summer Fringe</h3>
+        <p>Aplicaciones brillantes y flecos — vibe playero.</p>
+      </div>
+      <div class="card">
+        <div class="img"><img src="assets/product_2.jpg" alt="Duo perlas"></div>
+        <h3>Duo Perlas</h3>
+        <p>Mochilas con perlas y borlas XL.</p>
+      </div>
+      <div class="card">
+        <div class="img"><img src="assets/product_6.jpg" alt="Bordado multicolor"></div>
+        <h3>Bordado Multicolor</h3>
+        <p>Edición artesanal con bordado a mano.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cuidado</h2>
+    <p>Lava a mano con agua fría y jabón suave. No retuerzas; seca en plano y a la sombra. Limpia metales/semillas con paño seco.</p>
+  </section>
+
+  <section id="contacto">
+    <h2>Contacto</h2>
+    <p><strong>Instagram:</strong> <a href="https://instagram.com/aya_artesanias" target="_blank" rel="noopener">@aya_artesanias</a><br>
+       <strong>WhatsApp:</strong> +57 321200200 — <a href="https://wa.me/57321200200" target="_blank" rel="noopener">Abrir chat</a></p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <small>© AYA Artesanías 2024–2025 · Hecho a mano en Colombia</small>
+  </div>
+</footer>
+</body>
+</html>
